@@ -1,4 +1,4 @@
-## Step 1) Set local.terra.money on /etc/hosts
+## Step 1) Add local.terra.money to /etc/hosts
 Add below line to /etc/hosts
 ```
 127.0.0.1 local.terra.money
