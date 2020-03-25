@@ -11,7 +11,7 @@ cd use-station
 yarn && yarn build
 yarn link
 ```
-`dist` directory should be exist after this.
+You should now have `dist` directory.
 
 ## Step 3) Clone & run Terra Station
 ```bash
@@ -21,8 +21,7 @@ yarn
 yarn link @terra-money/use-station # To use local build of useStation
 yarn start
 ```
-Now https://local.terra.money:3000 is running local server.
-You can use web version of Terra Station.
+Station will be served from https://local.terra.money:3000
 
 ## Step 4) Clone & run station-electron (keep web version server on)
 ```
@@ -31,5 +30,5 @@ cd station-electron
 yarn
 yarn start
 ```
-Now an electron app is running with https://local.terra.money:3000.
+Electron app will be served from: https://local.terra.money:3000.
 You can use app version of Terra Station.
